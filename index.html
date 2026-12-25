@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自媒体实践 · Rainy</title>
+<style>
+  :root{--ink:#1b1a18;--sub:#6b6560;--line:#e6e1da;--bg:#f7f5f1;--card:#fff;--a:#a8442f;--b:#2f5d7c;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:980px;margin:0 auto;padding:56px 24px 72px;}
+  header.top{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:32px;}
+  .eyebrow{font-size:12px;letter-spacing:.28em;color:var(--sub);text-transform:uppercase;margin:0 0 10px;}
+  h1{font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-size:clamp(30px,4.4vw,42px);line-height:1.25;margin:0 0 12px;font-weight:700;}
+  .lede{margin:0;color:var(--sub);font-size:15px;max-width:660px;}
+  .count{font-size:13px;color:var(--sub);margin-top:14px;}
+  .count b{color:var(--ink);font-weight:600;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 24px 20px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;}
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--a);}
+  .card.b::before{background:var(--b);}
+  .card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,26,24,.08);border-color:#d9d2c8;}
+  .kicker{font-size:11.5px;letter-spacing:.2em;color:var(--sub);}
+  .card h2{margin:0;font-size:21px;font-weight:700;}
+  .card p{margin:0;font-size:14px;color:var(--sub);}
+  .steps{margin:2px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px;}
+  .steps li{font-size:12px;color:#4a4642;background:#faf8f5;border:1px solid var(--line);border-radius:999px;padding:3px 10px;}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px;}
+  .btn{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;text-decoration:none;padding:8px 14px;border-radius:9px;border:1px solid var(--line);color:var(--ink);background:#fcfbf9;transition:background .15s ease,border-color .15s ease,color .15s ease;}
+  .btn:hover{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .btn.ghost{background:transparent;}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;}
+  footer a{color:var(--sub);text-decoration:none;border-bottom:1px solid #d8d2c9;}
+  footer a:hover{color:var(--ink);border-color:var(--ink);}
+  @media (max-width:520px){.wrap{padding:40px 18px 56px;}.card{padding:22px 18px 18px;}}
+  @media print{body{background:#fff;}.card:hover{transform:none;box-shadow:none;}.btn{display:none;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <p class="eyebrow">Creator Practice</p>
+    <h1>自媒体实践</h1>
+    <p class="lede">两个自己从零跑起来的账号：小红书探店（执行手册）与抖音单词视频（43 期成片）。流程和成片都放在这里，随时可以复盘或复用。</p>
+    <p class="count">共 <b>2</b> 个项目 · 小红书探店手册 <b>5</b> 步 + 抖音单词视频 <b>43</b> 期</p>
+  </header>
+
+  <main class="grid">
+
+    <article class="card">
+      <span class="kicker">小红书 · 到店探店</span>
+      <h2>小红书探店</h2>
+      <p>探店执行手册（Store Playbook）：从搜帖、过门判重、四件套报名、台账复盘到中签后收口，读完即可照着报，避免白跑和重复投。</p>
+      <ul class="steps">
+        <li>01 搜帖与挖新</li><li>02 过门与判重</li><li>03 四件套报名</li><li>04 台账与复盘</li><li>05 中签后收口</li>
+      </ul>
+      <div class="links">
+        <a class="btn" href="https://rainyland.github.io/tan-dian-sop/" target="_blank" rel="noopener">打开执行手册 →</a>
+        <a class="btn ghost" href="https://rainyland.github.io/tan-dian-sop/01-search.html" target="_blank" rel="noopener">从 01 步开始 →</a>
+      </div>
+    </article>
+
+    <article class="card b">
+      <span class="kicker">抖音 · 英语单词短视频</span>
+      <h2>抖音单词视频</h2>
+      <p>英语直觉训练系列：一期一个词，9:16 竖屏、约 15 秒，人物讲解配场景动作与词卡。合集页按顺序排列，点封面直接播放。</p>
+      <ul class="steps">
+        <li>43 期成片</li><li>9:16 / 约 15 秒</li><li>配音 + 字幕 + 词卡</li>
+      </ul>
+      <div class="links">
+        <a class="btn" href="https://rainyland.github.io/english-words-video/" target="_blank" rel="noopener">打开合集（43 期）→</a>
+        <a class="btn ghost" href="https://github.com/rainyland/english-words-video" target="_blank" rel="noopener">源码仓库 →</a>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    <span>Rainy · 自媒体实践</span>
+    <span><a href="https://rainyland.github.io/" target="_blank" rel="noopener">← 回到个人网站</a> &nbsp;·&nbsp; <a href="https://github.com/rainyland" target="_blank" rel="noopener">GitHub</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
